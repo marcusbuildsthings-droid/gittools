@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gittools-cli"
+version = "0.1.0"
+description = "Agent-friendly git helper CLI with JSON output"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Marcus", email = "marcus.builds.things@gmail.com"}]
+dependencies = ["click>=8.0"]
+keywords = ["git", "cli", "devtools", "automation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/marcusbuildsthings-droid/gittools"
+Repository = "https://github.com/marcusbuildsthings-droid/gittools"
+
+[project.scripts]
+gittools = "gittools_cli.main:cli"
